@@ -1,4 +1,4 @@
-          # Wait for Tailscale to assign an IP
+          
           $tsIP = $null
           $retries = 0
           while (-not $tsIP -and $retries -lt 10) {
